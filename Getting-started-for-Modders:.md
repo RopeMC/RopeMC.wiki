@@ -1,14 +1,14 @@
 # Maven
 ## Add the repository
-`<repositories>
+bc. <repositories>
         <repository>
             <id>bebendorf</id>
             <url>http://repo.bebendorf.eu/</url>
         </repository>
-    </repositories>`
+    </repositories>
 ## Add the Dependency
-`<dependency>
+bc. <dependency>
      <groupId>de.ropemc</groupId>
      <artifactId>RopeMC</artifactId>
      <version>LATEST</version>
-  </dependency>`
+  </dependency>
