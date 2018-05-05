@@ -8,7 +8,7 @@
         </repository>
 </repositories>
 ```
-## Add the Dependency
+## Add the dependency
 ```xml
 <dependency>
      <groupId>de.ropemc</groupId>
