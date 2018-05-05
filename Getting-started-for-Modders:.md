@@ -6,7 +6,7 @@
             <id>bebendorf</id>
             <url>http://repo.bebendorf.eu/</url>
         </repository>
-    </repositories>
+</repositories>
 ```
 ## Add the Dependency
 ```xml
@@ -14,5 +14,5 @@
      <groupId>de.ropemc</groupId>
      <artifactId>RopeMC</artifactId>
      <version>LATEST</version>
-  </dependency>
+</dependency>
 ```
