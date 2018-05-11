@@ -1,4 +1,14 @@
-# How to install
-
-Navigate to your Minecraft Directory, move the newest release from the [releases](https://github.com/RopeMC/RopeMC/releases) tab and rename it to `RopeMC.jar`.
-Now go to your Minecraft-Launcher, edit your profile, enable the JVM-Arguments and add `-javaagent:RopeMC.jar`, enjoy !
+# Home
+Welcome to our Wiki! This Wiki will provide you every information how to install RopeMC, mods, and also provides how you can develop Mods on your own with our API.
+##Table of contents
+- [Home](https://github.com/RopeMC/RopeMC/wiki/Home)
+- General
+  - How to install RopeMC
+  - Install mods for RopeMC
+  - Troubleshooting
+- Developers
+  - Create a mod
+    - [Configuring Maven]
+    - Creating our first mod!
+      -
+- Limitations
