@@ -1,6 +1,6 @@
 # Home
 Welcome to our Wiki! This Wiki will provide you every information how to install RopeMC, mods, and also provides how you can develop Mods on your own with our API.
-##Table of contents
+## Table of contents
 - [Home](https://github.com/RopeMC/RopeMC/wiki/Home)
 - General
   - How to install RopeMC
@@ -8,7 +8,7 @@ Welcome to our Wiki! This Wiki will provide you every information how to install
   - Troubleshooting
 - Developers
   - Create a mod
-    - [Configuring Maven]
+    - [Configuring Maven](https://github.com/RopeMC/RopeMC/wiki/Configuring-Maven)
     - Creating our first mod!
       -
 - Limitations
