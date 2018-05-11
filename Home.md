@@ -10,5 +10,4 @@ Welcome to our Wiki! This Wiki will provide you every information how to install
   - Create a mod
     - [Configuring Maven](https://github.com/RopeMC/RopeMC/wiki/Configuring-Maven)
     - Creating our first mod!
-      -
 - Limitations
