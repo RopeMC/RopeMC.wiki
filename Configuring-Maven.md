@@ -1,4 +1,3 @@
-# Maven
 ## Add the repository
 ```xml
 <repositories>
