@@ -1,17 +1,17 @@
 ## Add the repository
 ```xml
 <repositories>
-        <repository>
-            <id>bebendorf</id>
-            <url>http://repo.bebendorf.eu/</url>
-        </repository>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
 </repositories>
 ```
 ## Add the dependency
 ```xml
 <dependency>
-    <groupId>de.ropemc</groupId>
+    <groupId>com.github.RopeMC</groupId>
     <artifactId>RopeMC</artifactId>
-    <version>LATEST</version>
+    <version>-SNAPSHOT</version>
 </dependency>
 ```
