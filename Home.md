@@ -11,3 +11,4 @@ Welcome to our Wiki! This Wiki will provide you every information how to install
     - Creating our first mod!
   - Extend RopeMC's functions
     - Using the Transformer
+- Interal informations about techniques used
