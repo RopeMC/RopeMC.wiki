@@ -1,1 +1,1 @@
-[Home](https://github.com/RopeMC/RopeMC/wiki/)
+# [Home](https://github.com/RopeMC/RopeMC/wiki/)
