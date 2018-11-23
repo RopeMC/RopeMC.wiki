@@ -1,4 +1,3 @@
-# Home
 Welcome to our Wiki! This Wiki will provide you every information how to install RopeMC, mods, and also provides how you can develop Mods on your own with our API.
 ## Table of contents
 - [Home](https://github.com/RopeMC/RopeMC/wiki/Home)
