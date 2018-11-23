@@ -5,6 +5,7 @@ Welcome to our Wiki! This Wiki will provide you every information how to install
   - How to install RopeMC
   - [Install mods for RopeMC](https://github.com/RopeMC/RopeMC/wiki/Install-mods-for-RopeMC)
   - Troubleshooting
+  - Current multiplayer status
 - Development resources
   - Create a mod
     - [Configuring Maven](https://github.com/RopeMC/RopeMC/wiki/Configuring-Maven)
