@@ -4,7 +4,7 @@ Welcome to our Wiki! This Wiki will provide you every information how to install
 - [Home](https://github.com/RopeMC/RopeMC/wiki/Home)
 - General
   - How to install RopeMC
-  - Install mods for RopeMC
+  - [Install mods for RopeMC](https://github.com/RopeMC/RopeMC/wiki/Install-mods-for-RopeMC)
   - Troubleshooting
 - Developers
   - Create a mod
