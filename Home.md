@@ -7,9 +7,10 @@ Welcome to our Wiki! This Wiki will provide you every information how to install
   - Troubleshooting
   - Current multiplayer status
 - Development resources
+  - How to compile RopeMC
   - Create a mod
     - [Configuring Maven](https://github.com/RopeMC/RopeMC/wiki/Configuring-Maven)
-    - Creating our first mod!
+    - [Creating our first mod!](https://github.com/RopeMC/RopeMC/wiki/Creating-our-first-mod!)
   - Extend RopeMC's functions
     - Using the Transformer
 - Interal informations about techniques used
